@@ -1,0 +1,34 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+div{
+    width: 500px;
+    height: 500px;
+    margin: 200px auto;
+    border-radius: 50%;
+    cursor: pointer;
+    background-color: black;
+    animation: animation 10s infinite linear;
+}
+
+/*div:hover{
+    background-color: darkgray;
+}
+div:active{
+    background-color: rgb(236, 87, 87);
+}
+
+@keyframes animation {
+    0%{
+        background-color: black;
+    }
+    50%{
+        background-color:gray;
+    }
+    75%{
+        background-color: darkgray;
+    }
+}*/
